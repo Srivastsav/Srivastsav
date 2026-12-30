@@ -81,6 +81,6 @@ Cloud               → GCP IAM, compute, monitoring
 ```
 
 ## 🌐 Connect
-<p align="center"> <a href="https://srivastsav.github.io/Srivastsav/">Portfolio</a> • <a href="https://linkedin.com/in/sai-k-a97621388">LinkedIn</a> • <a href="mailto:saisrivastsav7@gmail.com">Email</a> </p>
+<p align="center"> <a href="https://srivastsav.github.io/Srivastsav/">Portfolio</a> • <a href="https://www.linkedin.com/in/sai-sri-vastsav-k-704b7015a/">LinkedIn</a> • <a href="mailto:saisrivastsav7@gmail.com">Email</a> </p>
 
                   
