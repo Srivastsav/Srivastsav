@@ -12,7 +12,7 @@ I design and validate systems across hardware testing, firmware validation, work
   <a href="https://srivastsav.github.io/Srivastsav/">
     <img src="https://img.shields.io/badge/Portfolio-Live-red?style=for-the-badge&logo=githubpages&logoColor=white" />
   </a>
-  <a href="https://linkedin.com/in/sai-k-a97621388">
+  <a href="https://www.linkedin.com/in/sai-sri-vastsav-k-704b7015a">
     <img src="https://img.shields.io/badge/LinkedIn-Sai%20Sri%20Vastsav-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:saisrivastsav7@gmail.com">
